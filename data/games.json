@@ -1,0 +1,8 @@
+[
+  {"id":"obby","name":"Block Obstacle Course","creator":"BlockVerse Team","category":"Obby","color":"#8b5cf6","accent":"#f59e0b","featured":true,"description":"Jump across floating platforms, dodge lava and reach the finish line. Checkpoints save your progress and every win pays out Blocks."},
+  {"id":"coins","name":"Coin Collector","creator":"BlockVerse Team","category":"Arcade","color":"#06b6d4","accent":"#facc15","featured":true,"description":"Race the clock across a huge map and grab every coin you can. Your score converts into Blocks when time runs out."},
+  {"id":"tycoon","name":"Block Tycoon","creator":"BlockVerse Team","category":"Tycoon","color":"#10b981","accent":"#fde047","featured":true,"description":"Buy machines, earn income and upgrade your base. Your progress is saved automatically on this device."},
+  {"id":"racing","name":"Block Racing","creator":"BlockVerse Team","category":"Racing","color":"#ef4444","accent":"#f8fafc","featured":false,"description":"Drive a vehicle around the track, hit every checkpoint and beat your best lap time."},
+  {"id":"sandbox","name":"Sandbox Builder","creator":"BlockVerse Team","category":"Sandbox","color":"#f97316","accent":"#a3e635","featured":false,"description":"Place and remove blocks, switch materials and save your creations for next time."},
+  {"id":"survival","name":"Wave Survival","creator":"BlockVerse Team","category":"Survival","color":"#6366f1","accent":"#f43f5e","featured":true,"description":"Fight off waves of enemies that get tougher each round. Survive longer to earn bigger rewards."}
+]

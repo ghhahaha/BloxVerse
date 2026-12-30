@@ -1,0 +1,12 @@
+[
+  {"id":"welcome","name":"Welcome to BlockVerse","desc":"Open BlockVerse for the first time.","reward":25},
+  {"id":"firstDaily","name":"Daily Habit","desc":"Claim your first daily reward.","reward":20},
+  {"id":"streak7","name":"Seven Day Streak","desc":"Claim daily rewards seven days in a row.","reward":150},
+  {"id":"firstFav","name":"Bookmarked","desc":"Add a game to your favorites.","reward":15},
+  {"id":"firstLike","name":"Thumbs Up","desc":"Rate a game.","reward":10},
+  {"id":"profile","name":"Make It Yours","desc":"Change your username or bio.","reward":20},
+  {"id":"backup","name":"Safe and Sound","desc":"Export a backup of your data.","reward":25},
+  {"id":"play1","name":"First Run","desc":"Play your first game.","reward":50},
+  {"id":"buy1","name":"First Purchase","desc":"Buy an item from the marketplace.","reward":50},
+  {"id":"create1","name":"Builder","desc":"Publish your first Studio game.","reward":200}
+]
